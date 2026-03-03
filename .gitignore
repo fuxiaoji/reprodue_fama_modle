@@ -42,9 +42,12 @@ env/
 data/raw/*.csv
 data/raw/*.txt
 data/raw/*.zip
+data/raw/*.pkl
+data/raw/*.xlsx
 data/processed/*.csv
 data/processed/*.parquet
 data/processed/*.pkl
+data/processed/*.xlsx
 
 # Keep directory structure but ignore contents
 !data/raw/.gitkeep
