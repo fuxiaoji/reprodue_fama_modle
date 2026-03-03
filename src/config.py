@@ -88,6 +88,9 @@ REGRESSION_CONFIG = {
 VIZ_THEME = "seaborn-v0_8-muted"  # seaborn主题
 COLOR_PALETTE = "muted"            # 色板：muted, colorblind, deep等
 
+# 图表DPI（分辨率）
+FIGURE_DPI = 300  # 高分辨率，适合期刊发表
+
 # 图表样式
 FIGURE_CONFIG = {
     "dpi": 300,                    # 图表分辨率
